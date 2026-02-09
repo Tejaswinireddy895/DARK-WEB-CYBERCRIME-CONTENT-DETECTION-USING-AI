@@ -1,0 +1,26 @@
+{
+  "fir_id": "FIR-20260209-360BBA",
+  "created_at": "2026-02-09T12:00:29.450546",
+  "crime_type": "Unauthorized System Access (IPC 66)",
+  "severity": "CRITICAL",
+  "confidence": 0.9976131916046143,
+  "status": "SUBMITTED",
+  "complainant": {
+    "name": "Srinidhi",
+    "email": "srinidhi@gmail.com",
+    "phone": "9866177639"
+  },
+  "incident_details": {
+    "description": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegram contact only.",
+    "detected_keywords": [
+      "ddos"
+    ],
+    "category": "Hacking Services",
+    "confidence_score": 0.9976131916046143
+  },
+  "threat_assessment": {},
+  "details": "\n        FIRST INFORMATION REPORT (FIR)\n        Cyber Crime Investigation\n\n        INCIDENT TYPE: Unauthorized System Access (IPC 66)\n        SEVERITY: CRITICAL\n        CONFIDENCE: 99.8%\n\n        SUMMARY:\n        This report documents a potential cybercrime incident detected through\n        automated content analysis. The incident involves hacking services\n        activities detected on dark web platforms.\n\n        TECHNICAL INDICATORS:\n        - Detected Category: Hacking Services\n        - Keywords Found: ddos\n        - Analysis Confidence: 99.8%\n\n        RECOMMENDED ACTIONS:\n        1. Immediate investigation by cyber crime unit\n        2. Digital evidence preservation\n        3. Coordinate with ISP for IP tracking\n        4. International cooperation if cross-border\n        5. Keep complainant informed of progress\n\n        STATUS: Investigation Pending\n        Assigned to: Cyber Crime Unit - Pending\n        ",
+  "notification_method": "both",
+  "case_officer": "Pending Assignment",
+  "next_follow_up": "2026-02-16T12:00:29.450546"
+}

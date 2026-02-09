@@ -1,0 +1,312 @@
+2026-02-07 19:19:53,366 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 19:19:53,424 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 19:20:26,582 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 19:20:26,627 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 19:21:16,617 - cybercrime_detector - INFO - Model loaded: bert in 83.18s
+{"timestamp": "2026-02-07T19:21:16.617198", "event": "model_load", "model_type": "bert", "load_time_ms": 83176.83}
+2026-02-07 19:21:16,621 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 19:21:16,639 - cybercrime_detector - INFO - Model loaded: bert in 50.01s
+{"timestamp": "2026-02-07T19:21:16.639255", "event": "model_load", "model_type": "bert", "load_time_ms": 50007.93}
+2026-02-07 19:21:16,643 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 19:22:26,992 - cybercrime_detector - INFO - Model loaded: bert in 32.82s
+{"timestamp": "2026-02-07T19:22:26.992255", "event": "model_load", "model_type": "bert", "load_time_ms": 32817.23}
+2026-02-07 19:22:27,534 - cybercrime_detector - INFO - Prediction: Normal (99.54%) - Risk: SAFE
+{"timestamp": "2026-02-07T19:22:27.534547", "event": "prediction", "text_preview": "Test text for prediction", "text_length": 24, "prediction": "Normal", "confidence": 0.9954, "keywords_count": 0, "keywords": [], "risk_level": "SAFE", "processing_time_ms": 541.29, "model_type": "bert"}
+2026-02-07 19:28:00,091 - cybercrime_detector - INFO - Prediction: Fake Documents (99.75%) - Risk: MEDIUM
+{"timestamp": "2026-02-07T19:28:00.091191", "event": "prediction", "text_preview": "High quality fake passport - passes UV light test. US, UK, EU available. Ships discrete packaging wi...", "text_length": 112, "prediction": "Fake Documents", "confidence": 0.9975, "keywords_count": 2, "keywords": ["passport", "fake"], "risk_level": "MEDIUM", "processing_time_ms": 1313.84, "model_type": "bert"}
+2026-02-07 19:46:05,214 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 19:46:05,215 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 19:46:08,019 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 19:46:08,086 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 19:46:08,094 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 19:46:08,139 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 19:46:24,381 - cybercrime_detector - INFO - Model loaded: bert in 16.28s
+{"timestamp": "2026-02-07T19:46:24.381569", "event": "model_load", "model_type": "bert", "load_time_ms": 16283.3}
+2026-02-07 19:46:24,397 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 19:46:24,450 - cybercrime_detector - INFO - Model loaded: bert in 16.31s
+{"timestamp": "2026-02-07T19:46:24.450529", "event": "model_load", "model_type": "bert", "load_time_ms": 16305.59}
+2026-02-07 19:46:24,459 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 19:46:40,561 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 19:46:40,624 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 19:46:43,258 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 19:46:43,284 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 19:46:43,322 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 19:46:52,309 - cybercrime_detector - INFO - Model loaded: bert in 8.98s
+{"timestamp": "2026-02-07T19:46:52.309756", "event": "model_load", "model_type": "bert", "load_time_ms": 8981.53}
+2026-02-07 19:46:52,310 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 19:46:52,315 - cybercrime_detector - INFO - Model loaded: bert in 8.99s
+{"timestamp": "2026-02-07T19:46:52.315886", "event": "model_load", "model_type": "bert", "load_time_ms": 8988.66}
+2026-02-07 19:46:52,316 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 19:48:03,791 - cybercrime_detector - INFO - Prediction: Financial Fraud (99.59%) - Risk: HIGH
+{"timestamp": "2026-02-07T19:48:03.791067", "event": "prediction", "text_preview": "Selling fresh CC dumps track 1&2 with PIN. US bins available. $50 each. Escrow accepted. Contact via...", "text_length": 110, "prediction": "Financial Fraud", "confidence": 0.9959, "keywords_count": 4, "keywords": ["escrow", "dumps", "cc", "fresh"], "risk_level": "HIGH", "processing_time_ms": 2346.24, "model_type": "bert"}
+2026-02-07 19:48:28,418 - cybercrime_detector - INFO - Prediction: Drug Sales (99.80%) - Risk: HIGH
+{"timestamp": "2026-02-07T19:48:28.418786", "event": "prediction", "text_preview": "Premium MDMA available for bulk orders. 98% purity tested. Ships from Netherlands. Vacuum sealed ste...", "text_length": 114, "prediction": "Drug Sales", "confidence": 0.998, "keywords_count": 4, "keywords": ["bulk", "mdma", "stealth", "shipping"], "risk_level": "HIGH", "processing_time_ms": 2294.08, "model_type": "bert"}
+2026-02-07 20:13:56,399 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-07T20:13:56.399006", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 525.97, "model_type": "bert"}
+2026-02-07 20:14:16,755 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-07T20:14:16.755561", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 486.99, "model_type": "bert"}
+2026-02-07 20:16:55,598 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:16:55,706 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:16:58,484 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:16:58,485 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:16:58,545 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:16:58,545 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:17:21,188 - cybercrime_detector - INFO - Model loaded: bert in 22.63s
+{"timestamp": "2026-02-07T20:17:21.188434", "event": "model_load", "model_type": "bert", "load_time_ms": 22631.34}
+2026-02-07 20:17:21,188 - cybercrime_detector - INFO - Model loaded: bert in 22.63s
+{"timestamp": "2026-02-07T20:17:21.188434", "event": "model_load", "model_type": "bert", "load_time_ms": 22631.34}
+2026-02-07 20:17:21,194 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:17:21,193 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:22:12,056 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:22:12,056 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:22:13,575 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:22:13,600 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:22:13,620 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:22:21,714 - cybercrime_detector - INFO - Model loaded: bert in 8.09s
+{"timestamp": "2026-02-07T20:22:21.714758", "event": "model_load", "model_type": "bert", "load_time_ms": 8090.45}
+2026-02-07 20:22:21,715 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:22:21,726 - cybercrime_detector - INFO - Model loaded: bert in 8.12s
+{"timestamp": "2026-02-07T20:22:21.726332", "event": "model_load", "model_type": "bert", "load_time_ms": 8121.61}
+2026-02-07 20:22:21,727 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:26:25,815 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-07T20:26:25.815474", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 782.65, "model_type": "bert"}
+2026-02-07 20:26:55,114 - cybercrime_detector - INFO - Prediction: Financial Fraud (99.59%) - Risk: HIGH
+{"timestamp": "2026-02-07T20:26:55.114800", "event": "prediction", "text_preview": "Selling fresh CC dumps track 1&2 with PIN. US bins available. $50 each. Escrow accepted. Contact via...", "text_length": 110, "prediction": "Financial Fraud", "confidence": 0.9959, "keywords_count": 4, "keywords": ["dumps", "fresh", "cc", "escrow"], "risk_level": "HIGH", "processing_time_ms": 796.5, "model_type": "bert"}
+2026-02-07 20:27:29,498 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:27:29,637 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:27:32,062 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:27:32,114 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:27:32,314 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:27:32,368 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:27:44,278 - cybercrime_detector - INFO - Model loaded: bert in 12.16s
+{"timestamp": "2026-02-07T20:27:44.278674", "event": "model_load", "model_type": "bert", "load_time_ms": 12159.06}
+2026-02-07 20:27:44,278 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:27:44,290 - cybercrime_detector - INFO - Model loaded: bert in 11.92s
+{"timestamp": "2026-02-07T20:27:44.290222", "event": "model_load", "model_type": "bert", "load_time_ms": 11917.91}
+2026-02-07 20:27:44,290 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:32:30,530 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:32:30,546 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:32:32,153 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:32:32,175 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:32:32,178 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:32:32,198 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:32:37,510 - cybercrime_detector - INFO - Model loaded: bert in 5.33s
+{"timestamp": "2026-02-07T20:32:37.510959", "event": "model_load", "model_type": "bert", "load_time_ms": 5333.9}
+2026-02-07 20:32:37,510 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:32:37,513 - cybercrime_detector - INFO - Model loaded: bert in 5.31s
+{"timestamp": "2026-02-07T20:32:37.513502", "event": "model_load", "model_type": "bert", "load_time_ms": 5312.34}
+2026-02-07 20:32:37,514 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:35:54,670 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:35:54,872 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:35:57,692 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:35:57,706 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:35:57,707 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:35:57,745 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:36:14,350 - cybercrime_detector - INFO - Model loaded: bert in 16.60s
+{"timestamp": "2026-02-07T20:36:14.350421", "event": "model_load", "model_type": "bert", "load_time_ms": 16599.76}
+2026-02-07 20:36:14,358 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:36:14,800 - cybercrime_detector - INFO - Model loaded: bert in 17.09s
+{"timestamp": "2026-02-07T20:36:14.800470", "event": "model_load", "model_type": "bert", "load_time_ms": 17090.27}
+2026-02-07 20:36:14,802 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:37:30,282 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:37:30,403 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:37:33,107 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:37:33,108 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:37:33,135 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:37:33,144 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:37:47,242 - cybercrime_detector - INFO - Model loaded: bert in 14.10s
+2026-02-07 20:37:47,242 - cybercrime_detector - INFO - Model loaded: bert in 14.09s
+{"timestamp": "2026-02-07T20:37:47.242865", "event": "model_load", "model_type": "bert", "load_time_ms": 14102.31}
+{"timestamp": "2026-02-07T20:37:47.242865", "event": "model_load", "model_type": "bert", "load_time_ms": 14093.74}
+2026-02-07 20:37:47,248 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:37:47,250 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:38:32,040 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-07T20:38:32.040688", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 748.26, "model_type": "bert"}
+2026-02-07 20:38:59,306 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:38:59,306 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:39:01,105 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:39:01,106 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:39:01,140 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:39:01,152 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:39:07,747 - cybercrime_detector - INFO - Model loaded: bert in 6.61s
+{"timestamp": "2026-02-07T20:39:07.747667", "event": "model_load", "model_type": "bert", "load_time_ms": 6605.35}
+2026-02-07 20:39:07,747 - cybercrime_detector - INFO - Model loaded: bert in 6.59s
+2026-02-07 20:39:07,748 - cybercrime_detector - INFO - BERT model preloaded
+{"timestamp": "2026-02-07T20:39:07.747667", "event": "model_load", "model_type": "bert", "load_time_ms": 6593.27}
+2026-02-07 20:39:07,748 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:39:17,785 - cybercrime_detector - INFO - Prediction: Fake Documents (99.75%) - Risk: MEDIUM
+{"timestamp": "2026-02-07T20:39:17.785802", "event": "prediction", "text_preview": "High quality fake passport - passes UV light test. US, UK, EU available. Ships discrete packaging wi...", "text_length": 112, "prediction": "Fake Documents", "confidence": 0.9975, "keywords_count": 2, "keywords": ["passport", "fake"], "risk_level": "MEDIUM", "processing_time_ms": 629.16, "model_type": "bert"}
+2026-02-07 20:44:57,327 - cybercrime_detector - INFO - Prediction: Normal (98.94%) - Risk: SAFE
+{"timestamp": "2026-02-07T20:44:57.327669", "event": "prediction", "text_preview": "Selling stolen credit card numbers and offering hacking services for hire.", "text_length": 74, "prediction": "Normal", "confidence": 0.9894, "keywords_count": 0, "keywords": [], "risk_level": "SAFE", "processing_time_ms": 98.57, "model_type": "bert"}
+2026-02-07 20:45:19,571 - cybercrime_detector - INFO - Prediction: Fake Documents (99.75%) - Risk: MEDIUM
+{"timestamp": "2026-02-07T20:45:19.571634", "event": "prediction", "text_preview": "High quality fake passport - passes UV light test. US, UK, EU available. Ships discrete packaging wi...", "text_length": 112, "prediction": "Fake Documents", "confidence": 0.9975, "keywords_count": 2, "keywords": ["passport", "fake"], "risk_level": "MEDIUM", "processing_time_ms": 513.58, "model_type": "bert"}
+2026-02-07 20:55:38,303 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:55:38,397 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 20:55:42,138 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:55:42,193 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:55:42,283 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:55:42,337 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:56:19,583 - cybercrime_detector - INFO - Model loaded: bert in 37.24s
+{"timestamp": "2026-02-07T20:56:19.583436", "event": "model_load", "model_type": "bert", "load_time_ms": 37240.67}
+2026-02-07 20:56:19,589 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:56:19,596 - cybercrime_detector - INFO - Model loaded: bert in 37.40s
+{"timestamp": "2026-02-07T20:56:19.596974", "event": "model_load", "model_type": "bert", "load_time_ms": 37399.92}
+2026-02-07 20:56:19,598 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:57:21,268 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 20:57:21,284 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 20:57:26,132 - cybercrime_detector - INFO - Model loaded: bert in 4.84s
+{"timestamp": "2026-02-07T20:57:26.131850", "event": "model_load", "model_type": "bert", "load_time_ms": 4844.94}
+2026-02-07 20:57:26,132 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 20:57:53,276 - cybercrime_detector - INFO - Prediction: Fake Documents (99.75%) - Risk: MEDIUM
+{"timestamp": "2026-02-07T20:57:53.276420", "event": "prediction", "text_preview": "High quality fake passport - passes UV light test. US, UK, EU available. Ships discrete packaging wi...", "text_length": 112, "prediction": "Fake Documents", "confidence": 0.9975, "keywords_count": 2, "keywords": ["passport", "fake"], "risk_level": "MEDIUM", "processing_time_ms": 715.51, "model_type": "bert"}
+2026-02-07 20:58:22,711 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-07T20:58:22.711095", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 619.91, "model_type": "bert"}
+2026-02-07 21:07:10,531 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 21:07:14,590 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 21:07:14,621 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 21:07:19,357 - cybercrime_detector - INFO - Model loaded: bert in 4.73s
+{"timestamp": "2026-02-07T21:07:19.357237", "event": "model_load", "model_type": "bert", "load_time_ms": 4733.87}
+2026-02-07 21:07:19,358 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 21:07:59,427 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-07T21:07:59.427028", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 547.66, "model_type": "bert"}
+2026-02-07 21:18:04,311 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 21:18:04,345 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 21:18:07,064 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 21:18:07,110 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 21:18:07,251 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 21:18:07,279 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 21:18:25,206 - cybercrime_detector - INFO - Model loaded: bert in 17.92s
+{"timestamp": "2026-02-07T21:18:25.205698", "event": "model_load", "model_type": "bert", "load_time_ms": 17923.75}
+2026-02-07 21:18:25,215 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 21:18:25,845 - cybercrime_detector - INFO - Model loaded: bert in 18.73s
+{"timestamp": "2026-02-07T21:18:25.845632", "event": "model_load", "model_type": "bert", "load_time_ms": 18733.36}
+2026-02-07 21:18:25,849 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 21:25:09,113 - cybercrime_detector - INFO - Prediction: Drug Sales (99.80%) - Risk: HIGH
+{"timestamp": "2026-02-07T21:25:09.113425", "event": "prediction", "text_preview": "Premium MDMA available for bulk orders. 98% purity tested. Ships from Netherlands. Vacuum sealed ste...", "text_length": 114, "prediction": "Drug Sales", "confidence": 0.998, "keywords_count": 4, "keywords": ["stealth", "shipping", "bulk", "mdma"], "risk_level": "HIGH", "processing_time_ms": 571.65, "model_type": "bert"}
+2026-02-07 21:25:30,431 - cybercrime_detector - INFO - Prediction: Drug Sales (99.80%) - Risk: HIGH
+{"timestamp": "2026-02-07T21:25:30.430583", "event": "prediction", "text_preview": "Premium MDMA available for bulk orders. 98% purity tested. Ships from Netherlands. Vacuum sealed ste...", "text_length": 114, "prediction": "Drug Sales", "confidence": 0.998, "keywords_count": 4, "keywords": ["stealth", "shipping", "bulk", "mdma"], "risk_level": "HIGH", "processing_time_ms": 531.0, "model_type": "bert"}
+2026-02-07 21:30:39,265 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 21:30:39,596 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 21:30:40,902 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 21:30:40,931 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 21:30:41,249 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 21:30:41,266 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 21:30:56,125 - cybercrime_detector - INFO - Model loaded: bert in 15.19s
+{"timestamp": "2026-02-07T21:30:56.125106", "event": "model_load", "model_type": "bert", "load_time_ms": 15190.15}
+2026-02-07 21:30:56,128 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 21:30:56,279 - cybercrime_detector - INFO - Model loaded: bert in 15.01s
+{"timestamp": "2026-02-07T21:30:56.279563", "event": "model_load", "model_type": "bert", "load_time_ms": 15009.79}
+2026-02-07 21:30:56,282 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 21:59:29,034 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 21:59:30,883 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 21:59:30,909 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 21:59:31,446 - cybercrime_detector - INFO - Shutting down API...
+2026-02-07 21:59:33,116 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-07 21:59:33,137 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-07 21:59:54,871 - cybercrime_detector - INFO - Model loaded: bert in 21.73s
+{"timestamp": "2026-02-07T21:59:54.871111", "event": "model_load", "model_type": "bert", "load_time_ms": 21729.54}
+2026-02-07 21:59:54,873 - cybercrime_detector - INFO - Model loaded: bert in 23.96s
+{"timestamp": "2026-02-07T21:59:54.872109", "event": "model_load", "model_type": "bert", "load_time_ms": 23959.93}
+2026-02-07 21:59:54,875 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-07 21:59:54,878 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-08 20:49:10,441 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-08 20:49:10,531 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-08 20:49:55,803 - cybercrime_detector - INFO - Model loaded: bert in 45.26s
+{"timestamp": "2026-02-08T20:49:55.803883", "event": "model_load", "model_type": "bert", "load_time_ms": 45259.26}
+2026-02-08 20:49:55,821 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:19:34,992 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:19:35,049 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:19:48,128 - cybercrime_detector - INFO - Model loaded: bert in 13.07s
+{"timestamp": "2026-02-09T11:19:48.127780", "event": "model_load", "model_type": "bert", "load_time_ms": 13070.77}
+2026-02-09 11:19:48,128 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:32:41,204 - cybercrime_detector - INFO - Shutting down API...
+2026-02-09 11:32:48,440 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:32:48,534 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:32:58,445 - cybercrime_detector - INFO - Model loaded: bert in 9.91s
+{"timestamp": "2026-02-09T11:32:58.445101", "event": "model_load", "model_type": "bert", "load_time_ms": 9906.7}
+2026-02-09 11:32:58,446 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:41:59,662 - cybercrime_detector - INFO - Shutting down API...
+2026-02-09 11:42:01,222 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:42:01,276 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:42:07,618 - cybercrime_detector - INFO - Model loaded: bert in 6.34s
+{"timestamp": "2026-02-09T11:42:07.618548", "event": "model_load", "model_type": "bert", "load_time_ms": 6338.16}
+2026-02-09 11:42:07,618 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:42:19,877 - cybercrime_detector - INFO - Shutting down API...
+2026-02-09 11:42:21,497 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:42:21,516 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:42:27,110 - cybercrime_detector - INFO - Model loaded: bert in 5.59s
+{"timestamp": "2026-02-09T11:42:27.110632", "event": "model_load", "model_type": "bert", "load_time_ms": 5591.05}
+2026-02-09 11:42:27,111 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:43:35,727 - cybercrime_detector - INFO - Shutting down API...
+2026-02-09 11:44:04,842 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:44:04,865 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:44:10,371 - cybercrime_detector - INFO - Model loaded: bert in 5.50s
+{"timestamp": "2026-02-09T11:44:10.371977", "event": "model_load", "model_type": "bert", "load_time_ms": 5503.26}
+2026-02-09 11:44:10,371 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:46:38,210 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:46:38,257 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:46:49,246 - cybercrime_detector - INFO - Model loaded: bert in 10.98s
+{"timestamp": "2026-02-09T11:46:49.246310", "event": "model_load", "model_type": "bert", "load_time_ms": 10983.88}
+2026-02-09 11:46:49,247 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:47:32,826 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:47:32,878 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:47:40,450 - cybercrime_detector - INFO - Model loaded: bert in 7.57s
+{"timestamp": "2026-02-09T11:47:40.450659", "event": "model_load", "model_type": "bert", "load_time_ms": 7567.43}
+2026-02-09 11:47:40,451 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:48:38,055 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:48:38,090 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:48:45,358 - cybercrime_detector - INFO - Model loaded: bert in 7.26s
+{"timestamp": "2026-02-09T11:48:45.358381", "event": "model_load", "model_type": "bert", "load_time_ms": 7263.11}
+2026-02-09 11:48:45,359 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:49:10,727 - cybercrime_detector - INFO - Shutting down API...
+2026-02-09 11:49:17,174 - cybercrime_detector - INFO - Shutting down API...
+2026-02-09 11:49:32,812 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:49:32,850 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:49:40,582 - cybercrime_detector - INFO - Model loaded: bert in 7.73s
+{"timestamp": "2026-02-09T11:49:40.582198", "event": "model_load", "model_type": "bert", "load_time_ms": 7725.05}
+2026-02-09 11:49:40,583 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:49:41,209 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:49:41,258 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:50:02,562 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:50:02,598 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:50:09,811 - cybercrime_detector - INFO - Model loaded: bert in 7.21s
+{"timestamp": "2026-02-09T11:50:09.811398", "event": "model_load", "model_type": "bert", "load_time_ms": 7208.99}
+2026-02-09 11:50:09,811 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:51:16,380 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:51:16,434 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:51:23,963 - cybercrime_detector - INFO - Model loaded: bert in 7.53s
+{"timestamp": "2026-02-09T11:51:23.963770", "event": "model_load", "model_type": "bert", "load_time_ms": 7525.07}
+2026-02-09 11:51:23,964 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:52:25,707 - cybercrime_detector - INFO - Shutting down API...
+2026-02-09 11:52:27,346 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:52:27,404 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:52:33,951 - cybercrime_detector - INFO - Model loaded: bert in 6.54s
+{"timestamp": "2026-02-09T11:52:33.951295", "event": "model_load", "model_type": "bert", "load_time_ms": 6542.99}
+2026-02-09 11:52:33,952 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:52:42,607 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:52:42,635 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:52:49,845 - cybercrime_detector - INFO - Model loaded: bert in 7.21s
+{"timestamp": "2026-02-09T11:52:49.845400", "event": "model_load", "model_type": "bert", "load_time_ms": 7206.39}
+2026-02-09 11:52:49,846 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:59:06,414 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:59:06,433 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:59:11,001 - cybercrime_detector - INFO - Model loaded: bert in 4.57s
+{"timestamp": "2026-02-09T11:59:11.001337", "event": "model_load", "model_type": "bert", "load_time_ms": 4566.01}
+2026-02-09 11:59:11,002 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 11:59:40,315 - cybercrime_detector - INFO - Prediction: Fake Documents (99.75%) - Risk: MEDIUM
+{"timestamp": "2026-02-09T11:59:40.315978", "event": "prediction", "text_preview": "Fake passport for sale. Passes UV test.", "text_length": 39, "prediction": "Fake Documents", "confidence": 0.9975, "keywords_count": 2, "keywords": ["fake", "passport"], "risk_level": "MEDIUM", "processing_time_ms": 637.72, "model_type": "bert"}
+2026-02-09 11:59:44,605 - cybercrime_detector - INFO - Starting Cybercrime Detection API...
+2026-02-09 11:59:44,656 - cybercrime_detector - INFO - MongoDB connected successfully
+2026-02-09 11:59:49,526 - cybercrime_detector - INFO - Model loaded: bert in 4.87s
+{"timestamp": "2026-02-09T11:59:49.526889", "event": "model_load", "model_type": "bert", "load_time_ms": 4866.48}
+2026-02-09 11:59:49,526 - cybercrime_detector - INFO - BERT model preloaded
+2026-02-09 12:00:22,090 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-09T12:00:22.090047", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 616.75, "model_type": "bert"}
+2026-02-09 12:00:57,762 - cybercrime_detector - INFO - Prediction: Financial Fraud (99.59%) - Risk: HIGH
+{"timestamp": "2026-02-09T12:00:57.762898", "event": "prediction", "text_preview": "Selling fresh CC dumps track 1&2 with PIN. US bins available. $50 each. Escrow accepted. Contact via...", "text_length": 110, "prediction": "Financial Fraud", "confidence": 0.9959, "keywords_count": 4, "keywords": ["dumps", "fresh", "cc", "escrow"], "risk_level": "HIGH", "processing_time_ms": 564.7, "model_type": "bert"}
+2026-02-09 12:01:49,310 - cybercrime_detector - INFO - Prediction: Drug Sales (99.80%) - Risk: HIGH
+{"timestamp": "2026-02-09T12:01:49.310662", "event": "prediction", "text_preview": "Premium MDMA available for bulk orders. 98% purity tested. Ships from Netherlands. Vacuum sealed ste...", "text_length": 114, "prediction": "Drug Sales", "confidence": 0.998, "keywords_count": 4, "keywords": ["bulk", "stealth", "mdma", "shipping"], "risk_level": "HIGH", "processing_time_ms": 1032.94, "model_type": "bert"}
+2026-02-09 12:02:02,594 - cybercrime_detector - INFO - Prediction: Drug Sales (99.80%) - Risk: HIGH
+{"timestamp": "2026-02-09T12:02:02.594053", "event": "prediction", "text_preview": "Premium MDMA available for bulk orders. 98% purity tested. Ships from Netherlands. Vacuum sealed ste...", "text_length": 114, "prediction": "Drug Sales", "confidence": 0.998, "keywords_count": 4, "keywords": ["bulk", "stealth", "mdma", "shipping"], "risk_level": "HIGH", "processing_time_ms": 1048.28, "model_type": "bert"}
+2026-02-09 12:06:38,013 - cybercrime_detector - INFO - Prediction: Hacking Services (99.76%) - Risk: HIGH
+{"timestamp": "2026-02-09T12:06:38.013547", "event": "prediction", "text_preview": "DDoS service - take down any website. 500Gbps attack power. $100/hour. Professional service. Telegra...", "text_length": 115, "prediction": "Hacking Services", "confidence": 0.9976, "keywords_count": 1, "keywords": ["ddos"], "risk_level": "HIGH", "processing_time_ms": 1298.05, "model_type": "bert"}

@@ -1,0 +1,29 @@
+{
+  "fir_id": "FIR-20260207-73C769",
+  "created_at": "2026-02-07T20:27:08.966727",
+  "crime_type": "Cyber Fraud (IPC 420, 406)",
+  "severity": "CRITICAL",
+  "confidence": 0.9959338307380676,
+  "status": "SUBMITTED",
+  "complainant": {
+    "name": "Srinidhi",
+    "email": "klsvgayatri@gmail.com",
+    "phone": "9866177639"
+  },
+  "incident_details": {
+    "description": "Selling fresh CC dumps track 1&2 with PIN. US bins available. $50 each. Escrow accepted. Contact via Telegram.",
+    "detected_keywords": [
+      "dumps",
+      "fresh",
+      "cc",
+      "escrow"
+    ],
+    "category": "Financial Fraud",
+    "confidence_score": 0.9959338307380676
+  },
+  "threat_assessment": {},
+  "details": "\n        FIRST INFORMATION REPORT (FIR)\n        Cyber Crime Investigation\n\n        INCIDENT TYPE: Cyber Fraud (IPC 420, 406)\n        SEVERITY: CRITICAL\n        CONFIDENCE: 99.6%\n\n        SUMMARY:\n        This report documents a potential cybercrime incident detected through\n        automated content analysis. The incident involves financial fraud\n        activities detected on dark web platforms.\n\n        TECHNICAL INDICATORS:\n        - Detected Category: Financial Fraud\n        - Keywords Found: dumps, fresh, cc, escrow\n        - Analysis Confidence: 99.6%\n\n        RECOMMENDED ACTIONS:\n        1. Immediate investigation by cyber crime unit\n        2. Digital evidence preservation\n        3. Coordinate with ISP for IP tracking\n        4. International cooperation if cross-border\n        5. Keep complainant informed of progress\n\n        STATUS: Investigation Pending\n        Assigned to: Cyber Crime Unit - Pending\n        ",
+  "notification_method": "both",
+  "case_officer": "Pending Assignment",
+  "next_follow_up": "2026-02-14T20:27:08.966727"
+}

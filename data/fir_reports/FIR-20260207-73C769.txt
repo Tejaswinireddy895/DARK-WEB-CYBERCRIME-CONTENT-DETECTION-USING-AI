@@ -1,0 +1,28 @@
+
+        FIRST INFORMATION REPORT (FIR)
+        Cyber Crime Investigation
+
+        INCIDENT TYPE: Cyber Fraud (IPC 420, 406)
+        SEVERITY: CRITICAL
+        CONFIDENCE: 99.6%
+
+        SUMMARY:
+        This report documents a potential cybercrime incident detected through
+        automated content analysis. The incident involves financial fraud
+        activities detected on dark web platforms.
+
+        TECHNICAL INDICATORS:
+        - Detected Category: Financial Fraud
+        - Keywords Found: dumps, fresh, cc, escrow
+        - Analysis Confidence: 99.6%
+
+        RECOMMENDED ACTIONS:
+        1. Immediate investigation by cyber crime unit
+        2. Digital evidence preservation
+        3. Coordinate with ISP for IP tracking
+        4. International cooperation if cross-border
+        5. Keep complainant informed of progress
+
+        STATUS: Investigation Pending
+        Assigned to: Cyber Crime Unit - Pending
+        

@@ -1,0 +1,29 @@
+{
+  "fir_id": "FIR-20260207-60419F",
+  "created_at": "2026-02-07T21:25:15.399302",
+  "crime_type": "Illegal Substance Distribution (IPC 21, 29)",
+  "severity": "CRITICAL",
+  "confidence": 0.9979884624481201,
+  "status": "SUBMITTED",
+  "complainant": {
+    "name": "Srinidhi",
+    "email": "srinidhi@gmail.com",
+    "phone": "9866177639"
+  },
+  "incident_details": {
+    "description": "Premium MDMA available for bulk orders. 98% purity tested. Ships from Netherlands. Vacuum sealed stealth shipping.",
+    "detected_keywords": [
+      "stealth",
+      "shipping",
+      "bulk",
+      "mdma"
+    ],
+    "category": "Drug Sales",
+    "confidence_score": 0.9979884624481201
+  },
+  "threat_assessment": {},
+  "details": "\n        FIRST INFORMATION REPORT (FIR)\n        Cyber Crime Investigation\n\n        INCIDENT TYPE: Illegal Substance Distribution (IPC 21, 29)\n        SEVERITY: CRITICAL\n        CONFIDENCE: 99.8%\n\n        SUMMARY:\n        This report documents a potential cybercrime incident detected through\n        automated content analysis. The incident involves drug sales\n        activities detected on dark web platforms.\n\n        TECHNICAL INDICATORS:\n        - Detected Category: Drug Sales\n        - Keywords Found: stealth, shipping, bulk, mdma\n        - Analysis Confidence: 99.8%\n\n        RECOMMENDED ACTIONS:\n        1. Immediate investigation by cyber crime unit\n        2. Digital evidence preservation\n        3. Coordinate with ISP for IP tracking\n        4. International cooperation if cross-border\n        5. Keep complainant informed of progress\n\n        STATUS: Investigation Pending\n        Assigned to: Cyber Crime Unit - Pending\n        ",
+  "notification_method": "both",
+  "case_officer": "Pending Assignment",
+  "next_follow_up": "2026-02-14T21:25:15.399302"
+}

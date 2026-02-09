@@ -1,0 +1,4 @@
+models/
+.venv/
+frontend-react/node_modules/
+frontend-react/dist/

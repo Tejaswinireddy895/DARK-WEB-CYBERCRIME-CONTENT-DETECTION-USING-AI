@@ -1,0 +1,15 @@
+{
+  "case_ref": "CASE-20260207-313263",
+  "fir_id": "FIR-20260207-798A04",
+  "created_at": "2026-02-07T21:08:04.471905",
+  "pdf_path": "data\\fir_reports\\FIR-20260207-798A04.pdf",
+  "complainant": {
+    "name": "Srinidhi",
+    "email": "srinidhi@gmail.com",
+    "phone": "9866177639"
+  },
+  "crime_type": "Unauthorized System Access (IPC 66)",
+  "severity": "CRITICAL",
+  "status": "SUBMITTED",
+  "notes": []
+}
